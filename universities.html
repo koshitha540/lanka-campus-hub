@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universities | Lanka Campus Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="universities.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">LANKA <span>CAMPUS HUB</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="universities.html" class="active">Universities</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="university-hero">
+        <h1>Explore Sri Lankan Universities</h1>
+        <p>Find university information, faculties, degree programmes and learning platforms.</p>
+    </section>
+
+    <section class="university-section">
+
+        <div class="university-heading">
+            <h2>Government Universities</h2>
+            <p id="universityCount">Loading universities...</p>
+        </div>
+
+        <div class="filter-area">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search university name or location..."
+            >
+
+            <select id="provinceFilter">
+                <option value="all">All Provinces</option>
+                <option value="Western">Western</option>
+                <option value="Central">Central</option>
+                <option value="Southern">Southern</option>
+                <option value="Northern">Northern</option>
+                <option value="Eastern">Eastern</option>
+                <option value="North Central">North Central</option>
+                <option value="North Western">North Western</option>
+                <option value="Sabaragamuwa">Sabaragamuwa</option>
+                <option value="Uva">Uva</option>
+            </select>
+
+            <select id="sortFilter">
+                <option value="default">Default Order</option>
+                <option value="az">Name A - Z</option>
+                <option value="za">Name Z - A</option>
+            </select>
+        </div>
+
+        <div id="universityContainer" class="university-grid">
+            <!-- University cards are added using JavaScript -->
+        </div>
+
+        <p id="noResults" class="no-results" hidden>
+            No universities found. Try another search.
+        </p>
+
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© <span id="year"></span> Lanka Campus Hub. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="universities.js"></script>
+
+</body>
+</html>

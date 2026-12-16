@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>University Details | Lanka Campus Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="university-details.css">
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            LANKA <span>CAMPUS HUB</span>
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="universities.html">Universities</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main class="details-main">
+
+    <a href="universities.html" class="back-link">
+        ← Back to Universities
+    </a>
+
+    <section class="details-hero">
+        <div>
+            <p class="small-heading">UNIVERSITY INFORMATION</p>
+            <h1 id="universityName">University Name</h1>
+            <p id="universityLocation">Location</p>
+
+            <div class="details-buttons">
+                <a href="#" id="officialWebsite" target="_blank"
+                   rel="noopener noreferrer" class="official-btn">
+                    Official Website ↗
+                </a>
+
+                <a href="#" id="vleWebsite" target="_blank"
+                   rel="noopener noreferrer" class="vle-details-btn">
+                    Visit VLE / LMS ↗
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="details-content">
+
+        <div class="info-section">
+            <h2>About University</h2>
+            <p id="universityDescription">
+                University information will appear here.
+            </p>
+        </div>
+
+        <div class="info-section">
+            <h2>Faculties</h2>
+            <div id="facultyContainer" class="faculty-grid"></div>
+        </div>
+
+        <div class="info-section">
+            <h2>Degree Programmes</h2>
+            <div id="degreeContainer" class="degree-grid"></div>
+        </div>
+
+        <div class="info-section">
+            <h2>Semester Subjects</h2>
+
+            <p class="subject-note" id="subjectNote">
+                Select a semester to view subjects.
+            </p>
+
+            <div id="semesterContainer" class="semester-buttons"></div>
+
+            <div id="subjectContainer" class="subject-list">
+                <p>Select a semester to view available subjects.</p>
+            </div>
+        </div>
+
+        <div id="notAvailable" class="not-available" hidden>
+            <h2>Detailed Information Not Available Yet</h2>
+            <p>
+                Detailed faculty, degree and semester information
+                has not been added for this university yet.
+                Please visit the official university website.
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>© <span id="year"></span> Lanka Campus Hub. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="universities.js"></script>
+<script src="university-details.js"></script>
+
+</body>
+</html>

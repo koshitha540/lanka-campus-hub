@@ -1,0 +1,167 @@
+
+.university-hero {
+    background: linear-gradient(135deg, #171717, #343434);
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.university-hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.university-hero p {
+    color: #dddddd;
+    font-size: 16px;
+}
+
+.university-section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 55px 25px;
+}
+
+.university-heading {
+    margin-bottom: 25px;
+}
+
+.university-heading h2 {
+    font-size: 28px;
+    color: #171717;
+}
+
+.university-heading p {
+    color: #64748b;
+    margin-top: 8px;
+}
+
+.filter-area {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.filter-area input,
+.filter-area select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+}
+
+.filter-area input:focus,
+.filter-area select:focus {
+    border-color: #d4a017;
+}
+
+.university-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.university-card {
+    background: white;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    transition: 0.3s;
+}
+
+.university-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.university-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    background: #eeeeee;
+}
+
+.university-card-content {
+    padding: 20px;
+}
+
+.university-card h3 {
+    color: #171717;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.university-card p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.university-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.university-actions a {
+    text-decoration: none;
+    padding: 10px 13px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.details-btn {
+    background: #171717;
+    color: white;
+}
+
+.vle-btn {
+    background: #d4a017;
+    color: #171717;
+}
+
+.details-btn:hover {
+    background: #0f766e;
+}
+
+.vle-btn:hover {
+    background: #f3d77a;
+}
+
+.no-results {
+    text-align: center;
+    padding: 30px;
+    color: #64748b;
+}
+
+@media (max-width: 900px) {
+    .university-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .university-hero h1 {
+        font-size: 27px;
+    }
+
+    .university-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-area {
+        grid-template-columns: 1fr;
+    }
+
+    .university-section {
+        padding: 35px 15px;
+    }
+}

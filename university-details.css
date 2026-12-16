@@ -1,0 +1,204 @@
+
+.details-main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 35px 25px 60px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #0f766e;
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.details-hero {
+    background: linear-gradient(135deg, #171717, #343434);
+    color: white;
+    padding: 55px 40px;
+    border-radius: 14px;
+    margin-bottom: 35px;
+}
+
+.small-heading {
+    color: #f3d77a;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.details-hero h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.details-hero p {
+    color: #dddddd;
+}
+
+.details-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.details-buttons a {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.official-btn {
+    background: #d4a017;
+    color: #171717;
+}
+
+.vle-details-btn {
+    background: white;
+    color: #171717;
+}
+
+.details-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.info-section {
+    background: white;
+    padding: 28px;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+}
+
+.info-section h2 {
+    color: #171717;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.info-section > p {
+    color: #555555;
+    line-height: 1.8;
+}
+
+.faculty-grid,
+.degree-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.faculty-card,
+.degree-card {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 9px;
+    border-left: 4px solid #d4a017;
+}
+
+.faculty-card h3,
+.degree-card h3 {
+    color: #171717;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.faculty-card p,
+.degree-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.semester-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.semester-btn {
+    border: none;
+    padding: 11px 17px;
+    border-radius: 7px;
+    background: #eeeeee;
+    color: #171717;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.semester-btn:hover,
+.semester-btn.active {
+    background: #171717;
+    color: white;
+}
+
+.subject-list {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 9px;
+}
+
+.subject-list ul {
+    padding-left: 22px;
+}
+
+.subject-list li {
+    padding: 8px 0;
+    color: #444444;
+}
+
+.subject-note {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.not-available {
+    background: #fff8e6;
+    border: 1px solid #f3d77a;
+    padding: 25px;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+.not-available h2 {
+    margin-bottom: 10px;
+}
+
+@media (max-width: 750px) {
+    .faculty-grid,
+    .degree-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .details-hero {
+        padding: 35px 22px;
+    }
+
+    .details-hero h1 {
+        font-size: 27px;
+    }
+}
+
+@media (max-width: 500px) {
+    .faculty-grid,
+    .degree-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details-main {
+        padding: 25px 15px 40px;
+    }
+
+    .info-section {
+        padding: 20px;
+    }
+}
