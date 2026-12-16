@@ -18,24 +18,6 @@ FILES
 - university-details.css
 - university-details.js
 
-IMAGE FILE NAMES
-colombo.jpg
-peradeniya.jpg
-sri-jayewardenepura.jpg
-kelaniya.jpg
-moratuwa.jpg
-jaffna.jpg
-ruhuna.jpg
-eastern.jpg
-south-eastern.jpg
-rajarata.jpg
-sabaragamuwa.jpg
-wayamba.jpg
-uva-wellassa.jpg
-vavuniya.jpg
-wickramarachchi.jpg
-visual-performing-arts.jpg
-open-university.jpg
 
 IMPORTANT
 The ZIP contains the complete HTML, CSS and JavaScript source code. It does not include copyrighted campus photo files. Download photos only from sources that permit reuse, and check attribution requirements.
